@@ -17,7 +17,7 @@ services:
 
   task: &pretix-common
     command: taskworker
-    image: ghcr.io/awsugid/gultix:v1.0.9
+    image: ghcr.io/awsugid/gultix:v1.0.10
     deploy:
       replicas: 2
     volumes:
@@ -45,7 +45,7 @@ services:
       replicas: 2
 
   nginx:
-    image: ghcr.io/awsugid/nginx:v1.0.9
+    image: ghcr.io/awsugid/nginx:v1.0.10
     ports:
       - 80:80
     depends_on:
